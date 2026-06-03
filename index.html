@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>App Finder</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <section class="top-panel">
+      <div>
+        <p class="eyebrow">Laptop helper</p>
+        <h1>Find the right app or website for what you want to do.</h1>
+      </div>
+
+      <label class="search-box" for="searchInput">
+        <span>Search task</span>
+        <input
+          id="searchInput"
+          type="search"
+          placeholder="Try: write Java code, watch videos, edit photo, make PPT..."
+          autocomplete="off"
+        />
+      </label>
+    </section>
+
+    <section class="quick-actions" aria-label="Quick searches">
+      <button data-query="write Java code">Java code</button>
+      <button data-query="watch videos">Watch videos</button>
+      <button data-query="make presentation">Presentation</button>
+      <button data-query="edit photos">Photo edit</button>
+      <button data-query="learn typing">Typing</button>
+      <button data-query="store files">Cloud storage</button>
+      <button data-query="play games">Play games</button>
+    </section>
+
+    <section class="results-head">
+      <h2 id="resultTitle">Popular suggestions</h2>
+      <p id="resultCount"></p>
+    </section>
+
+    <section id="results" class="grid" aria-live="polite"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
